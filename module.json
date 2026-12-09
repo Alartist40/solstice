@@ -1,0 +1,7 @@
+{
+  "id": "solstice",
+  "version": "1.0.0",
+  "harness": "https://github.com/Alartist40/mazzaroth-harness",
+  "entry": "src/SolsticeWorkspace.tsx",
+  "updated": "2026-12-09"
+}
